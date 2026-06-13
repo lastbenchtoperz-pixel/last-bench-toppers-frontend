@@ -9,6 +9,9 @@ function Home() {
         <h1 className="text-6xl md:text-8xl font-extrabold mb-6 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent">
           LAST BENCH TOPPERS
         </h1>
+        <p className="text-lg md:text-xl text-blue-400 font-semibold mb-4">
+          Owner & Managed By Anurag Meena Ji
+        </p>
 
         <p className="text-xl md:text-2xl text-gray-300 max-w-3xl mb-8">
           Study Smarter With AI. Access Notes, PYQs, AI Summaries and Announcements in one place.
@@ -53,7 +56,8 @@ function Home() {
           </p>
 
           <p className="text-blue-400 font-semibold mb-2">AI:</p>
-          <p className="text-gray-300 bg-slate-950/50 p-4 rounded-lg border border-slate-800 line-leading-relaxed">
+          {/* FIXED: Changed invalid 'line-leading-relaxed' to 'leading-relaxed' */}
+          <p className="text-gray-300 bg-slate-950/50 p-4 rounded-lg border border-slate-800 leading-relaxed">
             Database Management System (DBMS) is software used to store, manage and retrieve data efficiently. 
             Key concepts include ER Models, Relational Models, SQL Queries, Transactions and Concurrency Control.
           </p>
@@ -128,10 +132,23 @@ function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 text-center text-gray-500 text-sm">
-        Last Bench Toppers © 2026
-      </footer>
+      <footer className="border-t border-slate-800 py-8 text-center">
+        <h3 className="text-xl font-bold text-white">
+          LAST BENCH TOPERZ
+        </h3>
 
+        <p className="text-gray-400 mt-2">
+          Owner & Managed By
+        </p>
+
+        <p className="text-blue-400 font-semibold text-lg">
+          Anurag Meena Ji
+        </p>
+
+        <p className="text-gray-500 text-sm mt-4">
+          © 2026 LastBench Toperz. All Rights Reserved.
+        </p>
+      </footer>
     </div>
   );
 }
